@@ -7,7 +7,6 @@
 |Get Games                            |      +      |                           |
 |Get Game Analytics                   |      -      | analytics:read:games      |
 |Get Streams                          |      +      |                           |
-|Get Top Games                        |      +      |                           |
 |Get Streams Metadata                 |      +      |                           |
 |Get Top Games                        |      +      |                           |
 |Get Users                            |      +      | user:read:email           |
